@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios en HTML</title>
+    <meta name="description" content="Trabajaremos y entenderemos el uso de formulario">
+    <meta name="keywords" content="Formulario HTML, formularios">
+</head>
+<body>
+    <h1>FORMULARIOS EN HTML CON MINTIC</h1>
+        <h2>Vamos a usar Inputs</h2>
+            <form action="#">
+                <label for="" >Identificación:</label>
+                <input type="number">
+                <br>
+                <Label>Nombre:</Label>
+                <input type="text">
+                <br>
+                <label for="">Teléfono:</label>
+                <input type="tel">
+                <br>
+                <label for="">Correo:</label>
+                <input type="email">
+                <br>
+                <label for="">Color Favorito</label>
+                <input type="color">
+                <br>
+                <label for="">Fecha de Nacimiento</label>
+                <input type="date">
+                <br>
+                <label for="">Hora Actual</label>
+                <input type="">
+                <br>
+                <label for="">Carga tu foto</label>
+                <input type="file">
+                <br>
+                <label for="">Valor Oculto</label>
+                <input type="hidden" value="0987">
+                <br>
+                <label for="">Deporte que te gusta</label>
+                <br>
+                <input type="radio" name="deportes"><span>Voleibol</span><br>
+                <input type="radio" name="deportes" checked><span>Ciclistmo</span><br>
+                <input type="radio" name="deportes"><span>Natación</span><br>
+                <label for="">Hobbies</label><br>
+                <input type="checkbox" id="1"><label for="1">Leer</label><br>
+                <input type="checkbox" id="2" checked><label for="2">Videojuegos</label><br>
+                <input type="checkbox" id="3"><label for="3">Series y Peliculas</label><br>
+                <br>
+                <label for="">Contraseña:</label>
+                <input type="password" required placeholder="Son 4 dígitos" maxlength="4"><br>
+                <input type="submit" Value=Guardar><br>
+            </form>
+        <h2>Aquí Vienen las Listas Despelegables</h2>
+            <form action="https://google.com" target="_blank">
+                <fieldset title="Listas Despelegables">
+                    <legend>Deportes</legend>
+                    <select required>
+                        <option value="">Selecione un deporte</option>
+                        <option value="d1">Futbol</option>
+                        <option value="d2" selected>Voleibol</option>
+                        <option value="d3" disabled>Beisbol</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Ubicación</legend>
+                    <select>
+                        <optgroup label="Cundinamarca">
+                            <option value="">Funza</option>
+                            <option value="">Mosquera</option>
+                            <option value="">Chia</option>
+                        </optgroup>
+                        <optgroup label="Cesar">
+                            <option value="">Valledupar</option>
+                            <option value="">Bosconia</option>
+                            <option value="">Aguachica</option>
+                        </optgroup>    
+                        </select>
+                    <br>
+                    <label for="des">Descripción</label><br>
+                        <textarea id="des" rows="20"></textarea>
+                </fieldset>
+                <br>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Cancelar">
+                <input type="button" value="Botón deshbabilitado" disabled>    
+            </form>
+            
+</body>
+</html>
